@@ -126,7 +126,7 @@ app.post('/bfhl', async (req, res) => {
                     }
 
                     const prompt = `Answer in ONE WORD ONLY: ${value}`;
-                    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`;
+                    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
 
                     const response = await axios.post(apiUrl, {
                         contents: [{ parts: [{ text: prompt }] }]
