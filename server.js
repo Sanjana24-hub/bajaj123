@@ -7,7 +7,7 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-const OFFICIAL_EMAIL = "bhuwank4771.be23@chitkara.edu.in";
+const OFFICIAL_EMAIL = "sanjana4809.be23@chitkara.edu.in";
 
 // --- Helper Functions ---
 
